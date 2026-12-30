@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/manya09921/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0048-rotate-image](https://github.com/manya09921/leetcode-solutions/tree/master/0048-rotate-image) |
+| [0189-rotate-array](https://github.com/manya09921/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0496-next-greater-element-i](https://github.com/manya09921/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0622-design-circular-queue](https://github.com/manya09921/leetcode-solutions/tree/master/0622-design-circular-queue) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/manya09921/leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/manya09921/leetcode-solutions/tree/master/0048-rotate-image) |
+| [0189-rotate-array](https://github.com/manya09921/leetcode-solutions/tree/master/0189-rotate-array) |
 ## Matrix
 |  |
 | ------- |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/manya09921/leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0189-rotate-array](https://github.com/manya09921/leetcode-solutions/tree/master/0189-rotate-array) |
 ## String Matching
 |  |
 | ------- |
