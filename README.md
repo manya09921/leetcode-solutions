@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/manya09921/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0496-next-greater-element-i](https://github.com/manya09921/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0622-design-circular-queue](https://github.com/manya09921/leetcode-solutions/tree/master/0622-design-circular-queue) |
+| [1260-shift-2d-grid](https://github.com/manya09921/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/manya09921/leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Linked List
 |  |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/manya09921/leetcode-solutions/tree/master/0048-rotate-image) |
+| [1260-shift-2d-grid](https://github.com/manya09921/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 ## Binary Search
 |  |
 | ------- |
@@ -115,4 +117,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/manya09921/leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+## Simulation
+|  |
+| ------- |
+| [1260-shift-2d-grid](https://github.com/manya09921/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 <!---LeetCode Topics End-->
